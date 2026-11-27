@@ -1,0 +1,7 @@
+Metode,Teknik,Model,Akurasi,Precision,Recall,F1,AUC
+Hold-out 90:10,Tanpa,RF,99.42,99.43,99.42,99.42,99.96
+Hold-out 70:30,Tanpa,RF,99.03,99.03,99.03,99.03,99.96
+Hold-out 60:40,SMOTE-Tomek,RF,98.98,98.98,98.98,98.98,99.92
+Hold-out 80:20,Tomek,RF,98.83,98.83,98.83,98.83,99.91
+Stratified 5-Fold,SMOTE,RF,98.77,98.78,98.77,98.77,99.92
+Stratified 10-Fold,Tanpa,RF,98.66,98.68,98.66,98.66,99.91
