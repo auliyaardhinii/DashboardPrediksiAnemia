@@ -19,9 +19,9 @@ st.markdown(f'''<style>
 :root {{ --maroon:{RED}; }}
 [data-testid="stSidebar"] {{background:linear-gradient(160deg,{DARK},{RED});}}
 [data-testid="stSidebar"] * {{color:#fff!important;}}
-.block-container {{padding-top:1.1rem; padding-bottom:2rem; max-width:1750px;}}
-.brand {{background:linear-gradient(100deg,{DARK},{RED});color:#fff;border-radius:13px;padding:13px 20px;display:flex;align-items:center;gap:16px;margin-bottom:18px;box-shadow:0 3px 12px #50000822;}}
-.brand img {{height:58px;max-width:76px;object-fit:contain;background:#fff;padding:5px;border-radius:7px;}}
+.block-container {{padding-top:3.2rem; padding-bottom:2rem; max-width:1750px;}}
+.brand {{background:linear-gradient(100deg,{DARK},{RED});color:#fff;border-radius:13px;padding:16px 20px;display:flex;align-items:center;gap:16px;margin-top:0.4rem;margin-bottom:18px;box-shadow:0 3px 12px #50000822;overflow:visible;flex-wrap:wrap;}}
+.brand img {{height:64px;max-width:82px;object-fit:contain;background:#fff;padding:6px;border-radius:8px;display:block;}}
 .brand strong {{font-size:clamp(18px,2vw,27px);line-height:1.2;display:block;letter-spacing:.2px;}}
 .brand small {{font-size:13px;opacity:.92;}}
 h1,h2,h3 {{color:{RED}!important;}}
@@ -32,6 +32,22 @@ h1,h2,h3 {{color:{RED}!important;}}
 .result-card {{border:1px solid #efd5d8;background:linear-gradient(135deg,#fffafa,#fff0f1);border-radius:14px;padding:20px 22px;}}
 .small-muted {{color:#777;font-size:12px;}}
 section[data-testid="stSidebar"] .stRadio label {{padding:5px 0;}}
+@media (max-width: 768px) {{
+    .brand {{
+        padding: 14px 16px;
+        gap: 12px;
+    }}
+    .brand img {{
+        height: 54px;
+        max-width: 72px;
+    }}
+    .brand strong {{
+        font-size: 20px;
+    }}
+    .brand small {{
+        font-size: 12px;
+    }}
+}}
 </style>''', unsafe_allow_html=True)
 
 def img_b64(filename):
